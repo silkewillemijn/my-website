@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title> Silke Franken </title>
+        <link rel="stylesheet" href="css/style.css" />
+        <script src="js/script.js" defer></script>
+    </head>
+    <body class="theme-light">
+        <header class="site-header">
+            <a class="logo" href="/">Silke Franken</a>
+            <button id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+            <nav id="siteNav" class="nav" hidden>
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="blog.html">Blog</a>
+                <a href="about.html">About</a>
+                <button id="themeBtn" aria-pressed="false">🌙</button>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero">
+                <h1>Illustrator, UX Designer</h1>
+                <p>
+                    Hi, I am Silke. Here, you can explore my work, or learn more about me and my process!
+                </p>
+                <a class="btn" href="gallery.html">See my work!</a>
+            </section>
+
+            <section class="grid projects">
+                <article class="card">
+                    <img src="assets/img/sample1.jpg" alt="Self Portrait" />
+                    <h2>It's me!</h2>
+                    <p>Watercolour portrait</p>
+                  </article>
+                  <article class="card">
+                    <img src="assets/img/sample2.jpg" alt="Rabbits acryla gouache" />
+                    <h2>Rabbit chefs</h2>
+                    <p>Acryla Gouache painting</p>
+                  </article>
+                  <!-- Add more cards -->
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <small>© <span id="year"></span> Silke Franken</small>
+        </footer>
+
+    </body>
+</html>
